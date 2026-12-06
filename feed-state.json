@@ -1,0 +1,568 @@
+{
+  "talos": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T19:00:00.000Z"
+  },
+  "unit42": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T23:00:13.000Z"
+  },
+  "msft-ti": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T02:34:26.000Z"
+  },
+  "gtig": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-19T14:00:00.000Z"
+  },
+  "crowdstrike": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T06:00:00.000Z"
+  },
+  "securelist": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T07:00:00.000Z"
+  },
+  "sentinellabs": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T14:00:03.000Z"
+  },
+  "eset": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-19T08:00:00.000Z"
+  },
+  "recordedfuture": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T00:00:00.000Z"
+  },
+  "elastic": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T15:30:00.000Z"
+  },
+  "huntress": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T21:00:00.000Z"
+  },
+  "sophos": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T00:00:00.000Z"
+  },
+  "proofpoint": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-09T17:39:42.000Z"
+  },
+  "checkpoint": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T14:00:48.000Z"
+  },
+  "groupib": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T12:35:29.000Z"
+  },
+  "malwarebytes": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T15:52:15.000Z"
+  },
+  "bitdefender": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-26T08:55:20.000Z"
+  },
+  "zscaler": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T20:27:08.000Z"
+  },
+  "rapid7": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T15:31:28.000Z"
+  },
+  "volexity": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-10-16T18:27:25.000Z"
+  },
+  "fortiguard": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-24T14:00:00.000Z"
+  },
+  "infostealers": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T11:21:26.000Z"
+  },
+  "coveware": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-10-28T17:00:00.000Z"
+  },
+  "msft-secintel": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-11-24T14:31:08.976Z"
+  },
+  "sophos-blog": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T00:00:00.000Z"
+  },
+  "sophos-ransomware": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T00:00:00.000Z"
+  },
+  "projectzero": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-23T08:00:00.000Z"
+  },
+  "zdi-advisories": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T06:00:00.000Z"
+  },
+  "zdi-blog": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-18T17:23:52.000Z"
+  },
+  "exploitdb": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-11T00:00:00.000Z",
+    "seen": [
+      "exploitdb:2e9dc40ea82951cf",
+      "exploitdb:74561c4ec3159631",
+      "exploitdb:59b99e2adbc9cf10",
+      "exploitdb:f84147b20adfdee7",
+      "exploitdb:edc258d78e2b41fd",
+      "exploitdb:12734f5b1f1411c7",
+      "exploitdb:d6b0057c89739a8d",
+      "exploitdb:7a5c96086267bc10",
+      "exploitdb:ffff93f0b6db6b97",
+      "exploitdb:8ed9d1a2bd47c6d1",
+      "exploitdb:b07fa0516ac00485",
+      "exploitdb:64831b0e50b2143a",
+      "exploitdb:9fa911a73c6a57d3",
+      "exploitdb:12b1cfc82f9cfea8",
+      "exploitdb:fced099ea3eb130e",
+      "exploitdb:06e70e0c40c8aa1c",
+      "exploitdb:ef26b3af17e7470f",
+      "exploitdb:504c81ac7e168bf2",
+      "exploitdb:aba46d5d24b570ce",
+      "exploitdb:7fccb0ce571f9356",
+      "exploitdb:867ac27df914adfa",
+      "exploitdb:1703a317ecc12a76",
+      "exploitdb:9250dbd1a5cda963",
+      "exploitdb:8109a0431a91bb3b",
+      "exploitdb:9bbef26767d9e351",
+      "exploitdb:6df2cb20680ad45b",
+      "exploitdb:9d74514f5f5532da",
+      "exploitdb:77480b76002050ab",
+      "exploitdb:73264b2d960bf2ad",
+      "exploitdb:385ff93d08890768",
+      "exploitdb:47c2fd8b73bac3de",
+      "exploitdb:19ac0f3b11806ac3",
+      "exploitdb:de39efb4bad800ef",
+      "exploitdb:f19aa79626590908",
+      "exploitdb:af5a96c9f4b7ced9",
+      "exploitdb:6fc500cbb65ea932",
+      "exploitdb:d5bbdccb6aa6cd45",
+      "exploitdb:e6a48482a059cf62",
+      "exploitdb:4080733117a263be",
+      "exploitdb:70fa4507f1ddf6a2",
+      "exploitdb:0c8e809d9f4d40e7",
+      "exploitdb:89e8337ca3cc7211",
+      "exploitdb:0f39a1959e30121d",
+      "exploitdb:0c389c622bc1851c",
+      "exploitdb:e3c9e241960b414c",
+      "exploitdb:3031253b860ef3af",
+      "exploitdb:79aef80913fa9682",
+      "exploitdb:aab77b56320c2551",
+      "exploitdb:56511d4d43fcbc02"
+    ]
+  },
+  "qualys": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T17:29:09.000Z"
+  },
+  "tenable": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T23:27:00.000Z"
+  },
+  "certcc": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-16T16:17:31.751Z"
+  },
+  "vulncheck": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T00:00:00.000Z"
+  },
+  "watchtowr": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-05T21:19:58.000Z"
+  },
+  "horizon3": {
+    "consecutiveFailures": 280,
+    "lastOk": "2026-12-04T20:01:20.196Z",
+    "latestEntry": "2026-12-04T17:07:42.000Z"
+  },
+  "slcyber": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-24T00:00:00.000Z"
+  },
+  "portswigger": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T14:30:00.000Z"
+  },
+  "synacktiv": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z"
+  },
+  "trailofbits": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-01T18:30:00.000Z"
+  },
+  "bishopfox": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T14:00:00.000Z"
+  },
+  "projectdiscovery": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-10T12:25:00.000Z"
+  },
+  "wiz": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T13:00:01.000Z"
+  },
+  "orca": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T19:51:17.000Z"
+  },
+  "cisa-alerts": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T12:00:00.000Z"
+  },
+  "cisa-ics": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-01T12:00:00.000Z"
+  },
+  "cisa-icsmed": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-01T16:15:57.000Z"
+  },
+  "cisa-csa": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-10-19T19:18:07.000Z"
+  },
+  "cisa-news": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T12:00:00.000Z"
+  },
+  "fbi-ic3": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-16T15:00:00.000Z"
+  },
+  "europol": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z"
+  },
+  "ncsc-uk-reports": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-03T12:00:00.000Z"
+  },
+  "ncsc-uk-news": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T12:00:00.000Z"
+  },
+  "cert-eu": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z"
+  },
+  "cert-eu-ti": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z"
+  },
+  "cert-fr-alerts": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T00:00:00.000Z"
+  },
+  "cert-fr": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T00:00:00.000Z"
+  },
+  "cccs": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T19:26:37.000Z"
+  },
+  "ncsc-nl": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T13:08:37.000Z"
+  },
+  "msrc": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T09:28:06.000Z"
+  },
+  "cisco-psirt": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T21:28:40.000Z"
+  },
+  "panw-psirt": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-01T22:30:00.000Z"
+  },
+  "fortinet-psirt": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-20T07:00:00.000Z"
+  },
+  "ivanti": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-10T15:33:07.000Z"
+  },
+  "juniper": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-24T00:00:00.000Z"
+  },
+  "oracle-cpu": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-17T20:00:00.000Z"
+  },
+  "gitlab": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-25T00:00:00.000Z"
+  },
+  "chrome": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T18:13:32.569Z"
+  },
+  "google-security": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T22:26:00.000Z"
+  },
+  "aws-security": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T21:57:05.000Z"
+  },
+  "cloudflare": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T12:13:29.000Z"
+  },
+  "ubuntu-usn": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T04:31:49.000Z"
+  },
+  "redhat": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T04:41:23.000Z"
+  },
+  "debian-dsa": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T00:00:00.000Z"
+  },
+  "github-security": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T18:30:34.000Z"
+  },
+  "okta": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T00:00:00.000Z"
+  },
+  "bleepingcomputer": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T17:23:14.000Z"
+  },
+  "krebs": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-02T15:17:48.000Z"
+  },
+  "krebs-ransomware": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-11-24T14:31:08.976Z"
+  },
+  "darkreading": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T20:39:25.000Z"
+  },
+  "thehackernews": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-05T18:12:30.000Z"
+  },
+  "securityweek": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-05T18:48:22.000Z"
+  },
+  "therecord": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T21:00:00.000Z"
+  },
+  "cyberscoop": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T15:27:03.000Z"
+  },
+  "cyberscoop-ransomware": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-17T13:03:59.000Z"
+  },
+  "helpnet-ransomware": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T13:15:06.000Z"
+  },
+  "cybersecurity-dive": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T15:42:18.000Z"
+  },
+  "risky-bulletin": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T01:26:04.000Z"
+  },
+  "theregister": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T21:50:23.000Z"
+  },
+  "arstechnica": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T20:09:20.000Z"
+  },
+  "databreaches": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T13:49:56.000Z"
+  },
+  "za-techcentral": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T10:08:34.000Z"
+  },
+  "za-itweb": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T12:24:00.000Z"
+  },
+  "za-mybroadband": {
+    "consecutiveFailures": 62
+  },
+  "za-businesstech": {
+    "consecutiveFailures": 62
+  },
+  "za-itonline": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T05:36:27.000Z"
+  },
+  "sans-isc": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T17:26:31.000Z"
+  },
+  "greynoise": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-04T00:00:00.000Z"
+  },
+  "dfirreport": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-08-24T14:28:41.000Z"
+  },
+  "specterops": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-25T23:26:21.000Z"
+  },
+  "trustedsec": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T14:00:00.000Z"
+  },
+  "bhis": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-11-18T21:57:58.000Z"
+  },
+  "censys": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-03T16:46:40.000Z"
+  },
+  "wordfence": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T14:58:31.000Z"
+  },
+  "cve-now": {
+    "consecutiveFailures": 0,
+    "lastOk": "2026-12-06T17:51:05.219Z",
+    "latestEntry": "2026-12-06T17:01:13.000Z"
+  }
+}
