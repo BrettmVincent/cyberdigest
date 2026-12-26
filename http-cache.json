@@ -1,0 +1,327 @@
+{
+  "kev": {
+    "etag": "\"1eb564-66350b15a7588\"",
+    "lastModified": "Wed, 23 Dec 2026 17:48:04 GMT"
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/Applications.md": {
+    "etag": "W/\"950f1fb7ab033c15bac71cfdf1e2f35e713d016b4e1c757d118abaa2e9cc2daf\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/RMM-Tools.md": {
+    "etag": "W/\"4cf4ef892500e74fa0d43d4a83d7e904fa3b954c00f65ccc79293ff4d615812e\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/Drivers.md": {
+    "etag": "W/\"3ea6697336ef2f8f2f028b82196a7bb705334d26db44f639b3682d28b389e225\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/Exfiltration.md": {
+    "etag": "W/\"eebea3addf0bfd6f211d4f33950df2ae88bb9a5b653f3ea565a6cc8d63640079\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/FileTransferServers.md": {
+    "etag": "W/\"20c5563cbfd81f203e00c25960a7f3e087f2fd4377971c04ad3a9161a6f72629\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/CredentialTheft.md": {
+    "etag": "W/\"f0d4048a039508ec34c84e4dbb529b173a5c74a92640c763164220645db950ec\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/DefenseEvasion.md": {
+    "etag": "W/\"32f944f47ce8751810345c389611ff1b797990d48ab204d62bd68bebf5c1b8ae\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/Linux.md": {
+    "etag": "W/\"a3c8bafb9417ba035b56e00bed0fcfd4d1086eb64f2559d0340ce3a2747b4187\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/DiscoveryEnum.md": {
+    "etag": "W/\"2c5952f0cf0735cb32b52b62d0ade8cf7b6e0a269803a94b290fee097ac4a945\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/Microsoft.md": {
+    "etag": "W/\"c266699fc76029fec92aa2633f6c5931b44ea52d133bd63b6a0dd8bf12bc47fb\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/Networking.md": {
+    "etag": "W/\"9f3a7a68d42aeb9dd28d3a0f57ede90d96ad85bc99e37369f817a9643feb3709\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/NetworkEdge.md": {
+    "etag": "W/\"8207cdafa3622f6609908839430369b2a138965d64b5ceabb8349e8c6246a3f9\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/Offsec.md": {
+    "etag": "W/\"7fee541f3e8b85d794955c2721e3edf06595266d8e5a005a05e2f8f413daa447\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/RMM_Tools.md": {
+    "etag": "W/\"4f8e411e376c081cd3bc59097a13c23ae329b5cf707cd90483a84310228d88e0\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Tool-Matrix/HEAD/Tools/LOLBAS.md": {
+    "etag": "W/\"2277ef3927da99cab34d5fa3ab4b6210e33af89ee0599922d0955f0c6d738158\""
+  },
+  "https://raw.githubusercontent.com/BushidoUK/Ransomware-Vulnerability-Matrix/HEAD/Vulnerabilities/Virtualization.md": {
+    "etag": "W/\"bc232e42a80f1547499d85c9096f5d5b05fa9ef911b536435cd2466661e2e3a0\""
+  },
+  "epss": {
+    "etag": "\"cdb04cec7205dec651443067b58b47c4\"",
+    "lastModified": "Sat, 26 Dec 2026 13:30:33 GMT"
+  },
+  "https://raw.githubusercontent.com/Casualtek/Cyberwatch/HEAD/cyberattacks.json": {
+    "etag": "W/\"d13484707e9920f1a6a33a32379803bb7456ae169958d7a5322f15dc47f29e08\""
+  },
+  "unit42": {
+    "etag": "\"493c8bcc0754c057004d81b0e7edb69c-gzip\"",
+    "lastModified": "Thu, 24 Dec 2026 21:24:24 GMT"
+  },
+  "talos": {
+    "etag": "W/\"9035b-fz3Fh3jiQUnNXthG6gVVh1phDOk\""
+  },
+  "crowdstrike": {
+    "etag": "\"14b7-66383598c744c-gzip\"",
+    "lastModified": "Sat, 26 Dec 2026 06:14:14 GMT"
+  },
+  "sentinellabs": {
+    "etag": "W/\"1a140c01bd9ec8b6dc9b940a721d7771\""
+  },
+  "recordedfuture": {
+    "etag": "\"11cf3f9afc9b35c6dad0e13e345cf484\"",
+    "lastModified": "Tue, 22 Dec 2026 22:24:17 GMT"
+  },
+  "elastic": {},
+  "bitdefender": {
+    "etag": "W/\"4db8-PXHmoFdTNg4GIi+AxLek/7bc22c\""
+  },
+  "coveware": {
+    "etag": "W/\"e7aba58a19f2f5a65d53a72f27c1f64a\"",
+    "lastModified": "Thu, 17 Dec 2026 20:38:56 GMT"
+  },
+  "sophos-blog": {},
+  "qualys": {
+    "etag": "\"46f1aeb0f77f60049c247efc1bb1a9d6\"",
+    "lastModified": "Thu, 24 Dec 2026 16:00:00 GMT"
+  },
+  "vulncheck": {
+    "etag": "W/\"369a56d13906746e1ac07b965545515d\""
+  },
+  "projectdiscovery": {},
+  "wiz": {},
+  "synacktiv": {
+    "etag": "\"6b06e317-253b\"",
+    "lastModified": "Wed, 25 Nov 2026 13:31:03 GMT"
+  },
+  "cert-fr-alerts": {
+    "etag": "\"1136f28426c013e4a3d37973a4d33363\"",
+    "lastModified": "Thu, 24 Dec 2026 14:44:03 GMT"
+  },
+  "panw-psirt": {
+    "etag": "W/\"2179-gS+ERGjw4/Avvk2kTfJkwxhdAJY\""
+  },
+  "ivanti": {
+    "lastModified": "Thu, 17 Dec 2026 06:30:01 GMT"
+  },
+  "gitlab": {
+    "etag": "W/\"02269a730d34e8365e1fde02b3199505\""
+  },
+  "aws-security": {
+    "lastModified": "Wed, 23 Dec 2026 18:45:01 GMT"
+  },
+  "okta": {
+    "etag": "W/\"45b8ea6a7ab6d7d5de56cb1c2068caee\"",
+    "lastModified": "Wed, 23 Dec 2026 08:15:45 GMT"
+  },
+  "github-security": {},
+  "darkreading": {
+    "lastModified": "Sat, 26 Dec 2026 15:54:29 GMT"
+  },
+  "cyberscoop": {
+    "etag": "W/\"0f75c34601d6a77439adafb84ed10d16\"",
+    "lastModified": "Thu, 24 Dec 2026 18:55:26 GMT"
+  },
+  "cyberscoop-ransomware": {
+    "etag": "W/\"0f75c34601d6a77439adafb84ed10d16\"",
+    "lastModified": "Thu, 24 Dec 2026 18:55:26 GMT"
+  },
+  "risky-bulletin": {
+    "etag": "W/\"123dcc-jMyj5oKtERvBfwC0Cdcg2mIBExw\""
+  },
+  "greynoise": {
+    "lastModified": "Mon, 21 Dec 2026 21:00:05 GMT"
+  },
+  "dfirreport": {
+    "etag": "\"55d5bec5f97c9a9ce10b1a72039fd2bc-gzip\"",
+    "lastModified": "Mon, 14 Dec 2026 14:44:11 GMT"
+  },
+  "trustedsec": {},
+  "specterops": {
+    "etag": "W/\"f8db69d669a77e4e51c2349b0b80b306\"",
+    "lastModified": "Fri, 18 Dec 2026 23:51:48 GMT"
+  },
+  "fortinet-psirt": {
+    "etag": "\"6b2fe105-c46d\"",
+    "lastModified": "Sat, 26 Dec 2026 15:45:09 GMT"
+  },
+  "exploitdb": {
+    "lastModified": "Sat, 26 Dec 2026 15:50:04 GMT"
+  },
+  "sophos-ransomware": {},
+  "redhat": {
+    "etag": "W/\"de3cea01d39201f3ecf6f9c20c8e2834\"",
+    "lastModified": "Sat, 26 Dec 2026 15:54:29 GMT"
+  },
+  "slcyber": {
+    "lastModified": "Thu, 24 Dec 2026 11:01:15 GMT"
+  },
+  "censys": {
+    "etag": "\"e9e40ba0ed61c09263e01409af20d002\"",
+    "lastModified": "Thu, 24 Dec 2026 16:20:08 GMT"
+  },
+  "tenable": {
+    "lastModified": "Sat, 26 Dec 2026 14:21:44 GMT"
+  },
+  "trailofbits": {
+    "etag": "W/\"575866f8f2a61869c8d9fd9f01fdb6be-ssl\""
+  },
+  "volexity": {
+    "etag": "\"10322a350d79467294861195ed7bb419-gzip\"",
+    "lastModified": "Fri, 18 Dec 2026 19:06:59 GMT"
+  },
+  "securityweek": {
+    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
+    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
+  },
+  "ubuntu-usn": {},
+  "infostealers": {
+    "etag": "\"1037edd5d1fe91f769c255bfac52a358-gzip\"",
+    "lastModified": "Fri, 25 Dec 2026 13:45:51 GMT"
+  },
+  "cybersecurity-dive": {
+    "lastModified": "Wed, 23 Dec 2026 16:00:00 GMT"
+  },
+  "eset": {},
+  "bhis": {
+    "lastModified": "Wed, 16 Dec 2026 20:58:16 GMT"
+  },
+  "bleepingcomputer": {
+    "etag": "2af6483ed8641e9131569cf034336bbe",
+    "lastModified": "Sat, 26 Dec 2026 15:52:36 GMT"
+  },
+  "certcc": {
+    "lastModified": "Wed, 23 Dec 2026 18:05:08 GMT"
+  },
+  "groupib": {
+    "etag": "\"b10c3edf2e5c64272ab5ffbba56feadc-gzip\"",
+    "lastModified": "Sat, 26 Dec 2026 13:25:34 GMT"
+  },
+  "huntress": {},
+  "cisco-psirt": {},
+  "juniper": {},
+  "zscaler": {},
+  "msft-ti": {
+    "etag": "\"a1a0e7e0b8c0e86a9644b65f602081ab-gzip\"",
+    "lastModified": "Wed, 23 Dec 2026 22:22:33 GMT"
+  },
+  "gtig": {},
+  "cccs": {},
+  "sophos": {},
+  "databreaches": {
+    "etag": "W/\"d0ffadbf62144af9d7212feb08890def\"",
+    "lastModified": "Sat, 26 Dec 2026 13:17:20 GMT"
+  },
+  "projectzero": {
+    "lastModified": "Wed, 23 Dec 2026 02:21:52 GMT"
+  },
+  "cert-fr": {
+    "etag": "\"142b2288a915ff19851d83dac0c33bdb\"",
+    "lastModified": "Thu, 24 Dec 2026 14:47:08 GMT"
+  },
+  "oracle-cpu": {
+    "lastModified": "Tue, 15 Dec 2026 20:00:33 GMT"
+  },
+  "cloudflare": {},
+  "ncsc-uk-reports": {
+    "etag": "W/\"1797848040\"",
+    "lastModified": "Mon, 21 Dec 2026 10:14:00 GMT"
+  },
+  "ncsc-uk-news": {
+    "etag": "W/\"1797848003\"",
+    "lastModified": "Mon, 21 Dec 2026 10:13:23 GMT"
+  },
+  "malwarebytes": {},
+  "watchtowr": {
+    "etag": "W/\"80040-ntuOh8EWL02mx8cGrF3kGf6/vXc\""
+  },
+  "therecord": {},
+  "proofpoint": {
+    "etag": "\"1798299010\"",
+    "lastModified": "Sat, 26 Dec 2026 15:30:10 GMT"
+  },
+  "chrome": {
+    "lastModified": "Fri, 25 Dec 2026 22:42:39 GMT"
+  },
+  "thehackernews": {
+    "lastModified": "Sat, 26 Dec 2026 15:35:42 GMT"
+  },
+  "europol": {},
+  "za-itweb": {},
+  "google-security": {},
+  "cisa-alerts": {},
+  "cisa-ics": {},
+  "cisa-icsmed": {},
+  "cisa-csa": {},
+  "cisa-news": {},
+  "bishopfox": {},
+  "ncsc-nl": {
+    "etag": "\"0x8DF61BEC2675F59\"",
+    "lastModified": "Thu, 24 Dec 2026 13:06:44 GMT"
+  },
+  "za-itonline": {
+    "etag": "\"f17d080787a0f5b418826bf030206a71-gzip\"",
+    "lastModified": "Wed, 23 Dec 2026 09:26:10 GMT"
+  },
+  "checkpoint": {
+    "etag": "W/\"3c6fb9b40f481bac74173cb181264d09\"",
+    "lastModified": "Fri, 25 Dec 2026 13:20:46 GMT"
+  },
+  "rapid7": {
+    "lastModified": "Sat, 26 Dec 2026 15:47:34 GMT"
+  },
+  "wordfence": {
+    "etag": "\"e64a9104bfbcc322720c4ab456c19727\"",
+    "lastModified": "Tue, 22 Dec 2026 15:13:09 GMT"
+  },
+  "portswigger": {},
+  "arstechnica": {
+    "etag": "\"c8187fbab6f211331af72e9c2f3d06c9\"",
+    "lastModified": "Fri, 25 Dec 2026 11:00:28 GMT"
+  },
+  "helpnet-ransomware": {
+    "lastModified": "Sat, 26 Dec 2026 08:57:12 GMT"
+  },
+  "cert-eu": {},
+  "cert-eu-ti": {},
+  "msrc": {
+    "etag": "\"0x8DF614315EBDAB5\"",
+    "lastModified": "Wed, 23 Dec 2026 22:21:26 GMT"
+  },
+  "za-techcentral": {},
+  "krebs": {
+    "lastModified": "Fri, 25 Dec 2026 06:50:42 GMT"
+  },
+  "securelist": {
+    "etag": "W/\"b595388872a12922c229c80756a833c1\"",
+    "lastModified": "Fri, 25 Dec 2026 12:19:49 GMT"
+  },
+  "fbi-ic3": {},
+  "zdi-advisories": {},
+  "fortiguard": {
+    "etag": "\"4378b1a5ca7734dad487ab36d8393e09\"",
+    "lastModified": "Thu, 17 Dec 2026 14:00:48 GMT"
+  },
+  "zdi-blog": {
+    "etag": "W/\"7a540acfab4510ba8fb2b53508deeeed-gzip\""
+  },
+  "cve-now": {
+    "etag": "\"fnmEa5t4r-zj_BcUTi42d_\""
+  },
+  "debian-dsa": {
+    "etag": "\"3ff4-66387b8974f2c-gzip\"",
+    "lastModified": "Sat, 26 Dec 2026 11:27:08 GMT"
+  },
+  "sans-isc": {
+    "etag": "W/\"13fde-6638b60a5bd6d\"",
+    "lastModified": "Sat, 26 Dec 2026 15:48:53 GMT"
+  },
+  "orca": {
+    "etag": "W/\"9a0ef6460489f6eee25e513552ed6a73\"",
+    "lastModified": "Thu, 24 Dec 2026 08:22:26 GMT"
+  }
+}
